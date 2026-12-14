@@ -1,0 +1,1 @@
+Coloque aqui os prints e logs das execuções (rag, fine-tuning e solução).

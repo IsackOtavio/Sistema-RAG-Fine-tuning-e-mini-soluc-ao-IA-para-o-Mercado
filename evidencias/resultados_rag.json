@@ -1,0 +1,250 @@
+[
+  {
+    "pergunta": "Qual o prazo de entrega para Recife?",
+    "resposta": "A retirada gratuita está disponível na loja de Recife, no bairro de Boa Viagem, em 2 dias úteis após a confirmação do pagamento. [1] Recife e demais capitais do Nordeste: 3 a 7 dias úteis. [2] Nas capitais do Sudeste está disponível a entrega expressa, em 1 a 2 dias úteis, por R$ 29,90. [3]",
+    "fontes": [
+      {
+        "n": 1,
+        "arquivo": "01_entregas_e_prazos.txt",
+        "trecho": 3,
+        "score": 0.625,
+        "texto": "Rastreamento. Em até 24 horas após a postagem, o cliente recebe por e-mail o código de rastreamento. O acompanhamento também pode ser feito na área Meus Pedidos do site, com o número do pedido. Retirada em loja. A retirada gratuita está disponível na loja de Recife, no bairro de Boa Viagem, em 2 dias úteis após a confirmação do pagamento. É necessário apresentar um documento com foto e o número do pedido. Atraso e endereço incorreto."
+      },
+      {
+        "n": 2,
+        "arquivo": "01_entregas_e_prazos.txt",
+        "trecho": 1,
+        "score": 0.566,
+        "texto": "Prazos de entrega. Os prazos são contados em dias úteis a partir da confirmação do pagamento. Capitais do Sudeste: 2 a 5 dias úteis. Interior do Sudeste e região Sul: 4 a 8 dias úteis. Recife e demais capitais do Nordeste: 3 a 7 dias úteis. Demais regiões do Brasil: 5 a 12 dias úteis. Frete. O frete é grátis para compras acima de R$ 299,00 nas regiões Sul e Sudeste. Para as demais regiões, o frete grátis vale para compras acima de R$ 499,00."
+      },
+      {
+        "n": 3,
+        "arquivo": "01_entregas_e_prazos.txt",
+        "trecho": 2,
+        "score": 0.518,
+        "texto": "Para as demais regiões, o frete grátis vale para compras acima de R$ 499,00. Abaixo desses valores, o frete é calculado pelo CEP no carrinho de compras. Entrega expressa. Nas capitais do Sudeste está disponível a entrega expressa, em 1 a 2 dias úteis, por R$ 29,90. Os pedidos precisam ser pagos até as 14h para entrar no despacho do mesmo dia. Rastreamento. Em até 24 horas após a postagem, o cliente recebe por e-mail o código de rastreamento."
+      }
+    ],
+    "encontrou": true,
+    "esperado": "01_entregas_e_prazos.txt",
+    "acerto_top3": true,
+    "acerto_top1": true
+  },
+  {
+    "pergunta": "Posso devolver um produto se eu me arrepender da compra online?",
+    "resposta": "Nas compras feitas pelo site, o cliente pode desistir da compra em até 7 dias corridos após o recebimento do produto, sem precisar justificar, conforme o Código de Defesa do Consumidor. [1] O produto deve ser devolvido na embalagem original, com todos os acessórios e a nota fiscal. [1] Se o produto apresentar defeito de fabricação, o cliente pode solicitar a troca ou a devolução em até 30 dias após o recebimento. [1]",
+    "fontes": [
+      {
+        "n": 1,
+        "arquivo": "02_trocas_e_devolucoes.txt",
+        "trecho": 1,
+        "score": 0.665,
+        "texto": "Direito de arrependimento. Nas compras feitas pelo site, o cliente pode desistir da compra em até 7 dias corridos após o recebimento do produto, sem precisar justificar, conforme o Código de Defesa do Consumidor. O produto deve ser devolvido na embalagem original, com todos os acessórios e a nota fiscal. Produto com defeito. Se o produto apresentar defeito de fabricação, o cliente pode solicitar a troca ou a devolução em até 30 dias após o recebimento."
+      },
+      {
+        "n": 2,
+        "arquivo": "02_trocas_e_devolucoes.txt",
+        "trecho": 2,
+        "score": 0.569,
+        "texto": "Nesse caso, o frete de retorno é gratuito: a InovaTech envia um código de postagem reversa por e-mail. Produto diferente do pedido ou danificado no transporte. A troca é feita sem custo. O cliente deve recusar a entrega ou registrar o problema em até 48 horas, anexando fotos da embalagem e do produto. Como solicitar. A solicitação é feita na área Meus Pedidos, na opção Trocar ou devolver, ou pelo chat de atendimento. Depois da aprovação, o cliente tem 10 dias corridos para postar o produto."
+      },
+      {
+        "n": 3,
+        "arquivo": "02_trocas_e_devolucoes.txt",
+        "trecho": 4,
+        "score": 0.511,
+        "texto": "Itens que não podem ser devolvidos. Produtos com sinais de uso indevido, sem embalagem original ou com lacre de software violado não são aceitos para devolução por arrependimento."
+      }
+    ],
+    "encontrou": true,
+    "esperado": "02_trocas_e_devolucoes.txt",
+    "acerto_top3": true,
+    "acerto_top1": true
+  },
+  {
+    "pergunta": "Em quantas vezes posso parcelar no cartao sem juros?",
+    "resposta": "O parcelamento é em até 10 vezes sem juros para compras acima de R$ 300,00, com parcela mínima de R$ 30,00. [1] Para compras abaixo de R$ 300,00, o parcelamento é em até 3 vezes sem juros. [1] Em caso de cobrança duplicada, o valor excedente é estornado em até 5 dias úteis após a abertura de um chamado com o comprovante. [3]",
+    "fontes": [
+      {
+        "n": 1,
+        "arquivo": "03_formas_de_pagamento.txt",
+        "trecho": 1,
+        "score": 0.603,
+        "texto": "Cartão de crédito. Aceitamos Visa, Mastercard, Elo e Hipercard. O parcelamento é em até 10 vezes sem juros para compras acima de R$ 300,00, com parcela mínima de R$ 30,00. Para compras abaixo de R$ 300,00, o parcelamento é em até 3 vezes sem juros. O pagamento é analisado pelo sistema antifraude e, em alguns casos, a InovaTech pode pedir a confirmação dos dados do titular, o que pode adiar a aprovação em até 24 horas. Pix."
+      },
+      {
+        "n": 2,
+        "arquivo": "02_trocas_e_devolucoes.txt",
+        "trecho": 3,
+        "score": 0.593,
+        "texto": "Depois da aprovação, o cliente tem 10 dias corridos para postar o produto. Reembolso. O valor é devolvido em até 10 dias úteis após o produto chegar ao estoque e ser conferido. Pagamentos no cartão de crédito são estornados na fatura em até duas faturas seguintes. Pagamentos via Pix são devolvidos em até 2 dias úteis na conta de origem. Pagamentos de boleto são devolvidos por transferência bancária para uma conta de mesma titularidade. Itens que não podem ser devolvidos."
+      },
+      {
+        "n": 3,
+        "arquivo": "03_formas_de_pagamento.txt",
+        "trecho": 4,
+        "score": 0.556,
+        "texto": "Em caso de cobrança duplicada, o valor excedente é estornado em até 5 dias úteis após a abertura de um chamado com o comprovante."
+      }
+    ],
+    "encontrou": true,
+    "esperado": "03_formas_de_pagamento.txt",
+    "acerto_top3": true,
+    "acerto_top1": true
+  },
+  {
+    "pergunta": "Quanto tempo de garantia tem o notebook InovaBook?",
+    "resposta": "Todos os produtos InovaTech têm garantia de 12 meses contra defeitos de fabricação, já incluindo os 90 dias da garantia legal. [1] Os notebooks da linha InovaBook têm garantia estendida de 24 meses. [1] Após a análise, que leva até 3 dias úteis, a InovaTech indica uma assistência técnica autorizada ou envia a postagem reversa gratuita. [3]",
+    "fontes": [
+      {
+        "n": 1,
+        "arquivo": "04_garantia_e_suporte_tecnico.txt",
+        "trecho": 1,
+        "score": 0.678,
+        "texto": "Prazo de garantia. Todos os produtos InovaTech têm garantia de 12 meses contra defeitos de fabricação, já incluindo os 90 dias da garantia legal. Os notebooks da linha InovaBook têm garantia estendida de 24 meses. O prazo é contado a partir da data de emissão da nota fiscal. O que a garantia cobre. A garantia cobre defeitos de fabricação e falhas de funcionamento em uso normal."
+      },
+      {
+        "n": 2,
+        "arquivo": "05_catalogo_de_produtos.txt",
+        "trecho": 1,
+        "score": 0.668,
+        "texto": "Notebook InovaBook 14. Tela de 14 polegadas Full HD, processador Intel Core i5, 16 GB de memória RAM e SSD de 512 GB. Pesa 1,4 kg e a bateria dura até 10 horas de uso moderado. Preço: R$ 3.499,00. Fone InovaSound ANC. Fone Bluetooth 5.3 com cancelamento ativo de ruído. A bateria dura 30 horas com o estojo e o carregamento rápido de 10 minutos garante 3 horas de uso. Acompanha cabo USB-C. Preço: R$ 399,00. Smartwatch InovaFit 2."
+      },
+      {
+        "n": 3,
+        "arquivo": "04_garantia_e_suporte_tecnico.txt",
+        "trecho": 3,
+        "score": 0.579,
+        "texto": "Após a análise, que leva até 3 dias úteis, a InovaTech indica uma assistência técnica autorizada ou envia a postagem reversa gratuita. Prazo de reparo. O reparo em garantia é concluído em até 30 dias corridos. Se o conserto não for possível, o produto é substituído por outro igual ou equivalente, ou o valor pago é devolvido. Canais de suporte técnico. O atendimento é de segunda a sexta, das 8h às 18h, pelo chat do site, pelo WhatsApp (81) 99999-0000 ou pelo e-mail suporte@inovatech.example."
+      }
+    ],
+    "encontrou": true,
+    "esperado": "04_garantia_e_suporte_tecnico.txt",
+    "acerto_top3": true,
+    "acerto_top1": true
+  },
+  {
+    "pergunta": "Quanto dura a bateria do smartwatch InovaFit 2?",
+    "resposta": "A bateria dura até 7 dias e a resistência à água é de 5 ATM, o que permite nadar com o relógio. [1] Pesa 1,4 kg e a bateria dura até 10 horas de uso moderado. [2] A bateria dura 30 horas com o estojo e o carregamento rápido de 10 minutos garante 3 horas de uso. [2]",
+    "fontes": [
+      {
+        "n": 1,
+        "arquivo": "05_catalogo_de_produtos.txt",
+        "trecho": 2,
+        "score": 0.814,
+        "texto": "Acompanha cabo USB-C. Preço: R$ 399,00. Smartwatch InovaFit 2. Relógio inteligente com tela AMOLED de 1,4 polegada, GPS integrado e monitor de frequência cardíaca e de sono. A bateria dura até 7 dias e a resistência à água é de 5 ATM, o que permite nadar com o relógio. Compatível com Android e iOS. Preço: R$ 549,00. Carregador InovaCharge 65W GaN. Carregador compacto com tecnologia GaN, duas portas USB-C e uma USB-A. Carrega notebooks, tablets e celulares."
+      },
+      {
+        "n": 2,
+        "arquivo": "05_catalogo_de_produtos.txt",
+        "trecho": 1,
+        "score": 0.742,
+        "texto": "Notebook InovaBook 14. Tela de 14 polegadas Full HD, processador Intel Core i5, 16 GB de memória RAM e SSD de 512 GB. Pesa 1,4 kg e a bateria dura até 10 horas de uso moderado. Preço: R$ 3.499,00. Fone InovaSound ANC. Fone Bluetooth 5.3 com cancelamento ativo de ruído. A bateria dura 30 horas com o estojo e o carregamento rápido de 10 minutos garante 3 horas de uso. Acompanha cabo USB-C. Preço: R$ 399,00. Smartwatch InovaFit 2."
+      },
+      {
+        "n": 3,
+        "arquivo": "04_garantia_e_suporte_tecnico.txt",
+        "trecho": 4,
+        "score": 0.486,
+        "texto": "O tempo médio de primeira resposta é de 15 minutos no chat e de 1 dia útil no e-mail. Problemas comuns. Antes de abrir um chamado, recomenda-se reiniciar o aparelho, atualizar o firmware pelo aplicativo InovaConnect e, no caso dos fones, restaurar a configuração de fábrica mantendo o botão de energia pressionado por 10 segundos."
+      }
+    ],
+    "encontrou": true,
+    "esperado": "05_catalogo_de_produtos.txt",
+    "acerto_top3": true,
+    "acerto_top1": true
+  },
+  {
+    "pergunta": "Como funciona o desconto de pagamento via Pix?",
+    "resposta": "O pagamento via Pix tem 5% de desconto sobre o valor dos produtos e a aprovação é imediata, em geral em poucos minutos. [1] O cupom de primeira compra, PRIMEIRA10, dá 10% de desconto em compras acima de R$ 200,00 e não pode ser somado ao desconto do Pix. [2] Pagamentos via Pix são devolvidos em até 2 dias úteis na conta de origem. [3]",
+    "fontes": [
+      {
+        "n": 1,
+        "arquivo": "03_formas_de_pagamento.txt",
+        "trecho": 2,
+        "score": 0.718,
+        "texto": "Pix. O pagamento via Pix tem 5% de desconto sobre o valor dos produtos e a aprovação é imediata, em geral em poucos minutos. O código Pix gerado no checkout vale por 30 minutos. Passado esse tempo, o pedido é cancelado automaticamente. Boleto bancário. O boleto vence em 3 dias corridos e o pedido só é liberado depois da compensação, que leva de 1 a 2 dias úteis. Não há desconto para pagamento em boleto. Se o boleto vencer sem pagamento, o pedido é cancelado. Cupons."
+      },
+      {
+        "n": 2,
+        "arquivo": "03_formas_de_pagamento.txt",
+        "trecho": 3,
+        "score": 0.673,
+        "texto": "Se o boleto vencer sem pagamento, o pedido é cancelado. Cupons. Cada pedido aceita apenas um cupom de desconto. O cupom de primeira compra, PRIMEIRA10, dá 10% de desconto em compras acima de R$ 200,00 e não pode ser somado ao desconto do Pix. Cobrança duplicada ou recusada. Se o cartão for recusado, o cliente deve verificar o limite e os dados digitados ou tentar outro cartão."
+      },
+      {
+        "n": 3,
+        "arquivo": "02_trocas_e_devolucoes.txt",
+        "trecho": 3,
+        "score": 0.638,
+        "texto": "Depois da aprovação, o cliente tem 10 dias corridos para postar o produto. Reembolso. O valor é devolvido em até 10 dias úteis após o produto chegar ao estoque e ser conferido. Pagamentos no cartão de crédito são estornados na fatura em até duas faturas seguintes. Pagamentos via Pix são devolvidos em até 2 dias úteis na conta de origem. Pagamentos de boleto são devolvidos por transferência bancária para uma conta de mesma titularidade. Itens que não podem ser devolvidos."
+      }
+    ],
+    "encontrou": true,
+    "esperado": "03_formas_de_pagamento.txt",
+    "acerto_top3": true,
+    "acerto_top1": true
+  },
+  {
+    "pergunta": "A garantia cobre aparelho que caiu na agua?",
+    "resposta": "A garantia cobre defeitos de fabricação e falhas de funcionamento em uso normal. [1] Não cobre danos causados por queda, contato com líquidos, mau uso, violação do lacre, modificações no equipamento ou desgaste natural de peças, como almofadas de fones e pulseiras. [1] Se o conserto não for possível, o produto é substituído por outro igual ou equivalente, ou o valor pago é devolvido. [2]",
+    "fontes": [
+      {
+        "n": 1,
+        "arquivo": "04_garantia_e_suporte_tecnico.txt",
+        "trecho": 2,
+        "score": 0.672,
+        "texto": "A garantia cobre defeitos de fabricação e falhas de funcionamento em uso normal. Não cobre danos causados por queda, contato com líquidos, mau uso, violação do lacre, modificações no equipamento ou desgaste natural de peças, como almofadas de fones e pulseiras. Como acionar a garantia. O cliente deve abrir um chamado informando o número do pedido, a nota fiscal e uma descrição do problema, de preferência com fotos ou vídeo."
+      },
+      {
+        "n": 2,
+        "arquivo": "04_garantia_e_suporte_tecnico.txt",
+        "trecho": 3,
+        "score": 0.4,
+        "texto": "Após a análise, que leva até 3 dias úteis, a InovaTech indica uma assistência técnica autorizada ou envia a postagem reversa gratuita. Prazo de reparo. O reparo em garantia é concluído em até 30 dias corridos. Se o conserto não for possível, o produto é substituído por outro igual ou equivalente, ou o valor pago é devolvido. Canais de suporte técnico. O atendimento é de segunda a sexta, das 8h às 18h, pelo chat do site, pelo WhatsApp (81) 99999-0000 ou pelo e-mail suporte@inovatech.example."
+      },
+      {
+        "n": 3,
+        "arquivo": "04_garantia_e_suporte_tecnico.txt",
+        "trecho": 1,
+        "score": 0.397,
+        "texto": "Prazo de garantia. Todos os produtos InovaTech têm garantia de 12 meses contra defeitos de fabricação, já incluindo os 90 dias da garantia legal. Os notebooks da linha InovaBook têm garantia estendida de 24 meses. O prazo é contado a partir da data de emissão da nota fiscal. O que a garantia cobre. A garantia cobre defeitos de fabricação e falhas de funcionamento em uso normal."
+      }
+    ],
+    "encontrou": true,
+    "esperado": "04_garantia_e_suporte_tecnico.txt",
+    "acerto_top3": true,
+    "acerto_top1": true
+  },
+  {
+    "pergunta": "Quem paga o frete quando o produto vem com defeito?",
+    "resposta": "A garantia cobre defeitos de fabricação e falhas de funcionamento em uso normal. [1] O produto deve ser devolvido na embalagem original, com todos os acessórios e a nota fiscal. [2] Se o produto apresentar defeito de fabricação, o cliente pode solicitar a troca ou a devolução em até 30 dias após o recebimento. [2]",
+    "fontes": [
+      {
+        "n": 1,
+        "arquivo": "04_garantia_e_suporte_tecnico.txt",
+        "trecho": 2,
+        "score": 0.557,
+        "texto": "A garantia cobre defeitos de fabricação e falhas de funcionamento em uso normal. Não cobre danos causados por queda, contato com líquidos, mau uso, violação do lacre, modificações no equipamento ou desgaste natural de peças, como almofadas de fones e pulseiras. Como acionar a garantia. O cliente deve abrir um chamado informando o número do pedido, a nota fiscal e uma descrição do problema, de preferência com fotos ou vídeo."
+      },
+      {
+        "n": 2,
+        "arquivo": "02_trocas_e_devolucoes.txt",
+        "trecho": 1,
+        "score": 0.53,
+        "texto": "Direito de arrependimento. Nas compras feitas pelo site, o cliente pode desistir da compra em até 7 dias corridos após o recebimento do produto, sem precisar justificar, conforme o Código de Defesa do Consumidor. O produto deve ser devolvido na embalagem original, com todos os acessórios e a nota fiscal. Produto com defeito. Se o produto apresentar defeito de fabricação, o cliente pode solicitar a troca ou a devolução em até 30 dias após o recebimento."
+      },
+      {
+        "n": 3,
+        "arquivo": "04_garantia_e_suporte_tecnico.txt",
+        "trecho": 1,
+        "score": 0.516,
+        "texto": "Prazo de garantia. Todos os produtos InovaTech têm garantia de 12 meses contra defeitos de fabricação, já incluindo os 90 dias da garantia legal. Os notebooks da linha InovaBook têm garantia estendida de 24 meses. O prazo é contado a partir da data de emissão da nota fiscal. O que a garantia cobre. A garantia cobre defeitos de fabricação e falhas de funcionamento em uso normal."
+      }
+    ],
+    "encontrou": true,
+    "esperado": "02_trocas_e_devolucoes.txt",
+    "acerto_top3": true,
+    "acerto_top1": false
+  }
+]

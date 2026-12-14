@@ -1,0 +1,177 @@
+{
+  "modelo": "bertimbau_lora",
+  "hiperparametros": {
+    "modelo_base": "neuralmind/bert-base-portuguese-cased",
+    "tecnica": "LoRA",
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.1,
+    "modulos_alvo": [
+      "query",
+      "value"
+    ],
+    "otimizador": "AdamW",
+    "taxa_aprendizagem": 0.0002,
+    "epocas": 10,
+    "batch_size": 8,
+    "max_len": 64,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "scheduler": "linear com warmup",
+    "semente": 42
+  },
+  "teste": {
+    "acuracia": 0.72,
+    "f1_macro": 0.7203896103896105,
+    "relatorio": {
+      "entrega": {
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1-score": 0.5714285714285714,
+        "support": 5.0
+      },
+      "garantia_suporte": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 5.0
+      },
+      "pagamento": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "produtos": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 5.0
+      },
+      "troca_devolucao": {
+        "precision": 0.4444444444444444,
+        "recall": 0.8,
+        "f1-score": 0.5714285714285714,
+        "support": 5.0
+      },
+      "accuracy": 0.72,
+      "macro avg": {
+        "precision": 0.8155555555555555,
+        "recall": 0.72,
+        "f1-score": 0.7203896103896105,
+        "support": 25.0
+      },
+      "weighted avg": {
+        "precision": 0.8155555555555556,
+        "recall": 0.72,
+        "f1-score": 0.7203896103896104,
+        "support": 25.0
+      }
+    },
+    "matriz_confusao": [
+      [
+        2,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        4
+      ]
+    ]
+  },
+  "historico": [
+    {
+      "epoca": 1,
+      "loss_treino": 1.627184115923368,
+      "acuracia_val": 0.28,
+      "f1_val": 0.2074074074074074
+    },
+    {
+      "epoca": 2,
+      "loss_treino": 1.5863070579675527,
+      "acuracia_val": 0.28,
+      "f1_val": 0.20476190476190476
+    },
+    {
+      "epoca": 3,
+      "loss_treino": 1.533845773110023,
+      "acuracia_val": 0.4,
+      "f1_val": 0.3142857142857143
+    },
+    {
+      "epoca": 4,
+      "loss_treino": 1.4920323078448956,
+      "acuracia_val": 0.48,
+      "f1_val": 0.4292063492063492
+    },
+    {
+      "epoca": 5,
+      "loss_treino": 1.4544998040566077,
+      "acuracia_val": 0.48,
+      "f1_val": 0.40634920634920635
+    },
+    {
+      "epoca": 6,
+      "loss_treino": 1.3815392805979803,
+      "acuracia_val": 0.48,
+      "f1_val": 0.43015873015873013
+    },
+    {
+      "epoca": 7,
+      "loss_treino": 1.3030991279161894,
+      "acuracia_val": 0.48,
+      "f1_val": 0.43015873015873013
+    },
+    {
+      "epoca": 8,
+      "loss_treino": 1.2132492569776683,
+      "acuracia_val": 0.52,
+      "f1_val": 0.4666666666666667
+    },
+    {
+      "epoca": 9,
+      "loss_treino": 1.1919106841087341,
+      "acuracia_val": 0.52,
+      "f1_val": 0.4666666666666667
+    },
+    {
+      "epoca": 10,
+      "loss_treino": 1.160785170701834,
+      "acuracia_val": 0.52,
+      "f1_val": 0.4666666666666667
+    }
+  ],
+  "parametros": {
+    "total": 109225738,
+    "treinaveis": 298757
+  },
+  "tempo_treino_s": 5.4,
+  "dispositivo": "cuda"
+}

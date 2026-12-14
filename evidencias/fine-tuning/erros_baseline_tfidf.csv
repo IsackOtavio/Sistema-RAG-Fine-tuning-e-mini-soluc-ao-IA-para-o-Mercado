@@ -1,0 +1,8 @@
+texto,real,previsto,confianca
+Posso falar com o suporte pelo WhatsApp?,garantia_suporte,pagamento,0.299
+Como sei se o pagamento do meu pedido foi aprovado?,pagamento,entrega,0.405
+Como faço para trocar um tamanho ou modelo?,troca_devolucao,entrega,0.405
+Pedi ontem e quero receber ainda esta semana,entrega,troca_devolucao,0.35
+A cobrança apareceu na fatura com valor diferente,pagamento,troca_devolucao,0.324
+O mouse usa pilha ou bateria recarregável?,produtos,garantia_suporte,0.378
+A tela do notebook ficou com linhas coloridas,garantia_suporte,produtos,0.745

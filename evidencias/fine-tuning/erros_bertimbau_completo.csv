@@ -1,0 +1,6 @@
+texto,real,previsto,confianca
+Como restauro o fone para a configuração de fábrica?,garantia_suporte,produtos,0.353
+Como sei se o pagamento do meu pedido foi aprovado?,pagamento,troca_devolucao,0.314
+Quero o dinheiro de volta porque não gostei,troca_devolucao,pagamento,0.277
+Pedi ontem e quero receber ainda esta semana,entrega,troca_devolucao,0.273
+Quero mudar o endereço de entrega antes do envio,entrega,troca_devolucao,0.258

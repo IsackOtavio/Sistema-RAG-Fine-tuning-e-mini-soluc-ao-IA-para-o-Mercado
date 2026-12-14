@@ -1,0 +1,140 @@
+{
+  "modelo": "bertimbau_completo",
+  "hiperparametros": {
+    "modelo_base": "neuralmind/bert-base-portuguese-cased",
+    "otimizador": "AdamW",
+    "taxa_aprendizagem": 2e-05,
+    "epocas": 5,
+    "batch_size": 8,
+    "max_len": 64,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "scheduler": "linear com warmup",
+    "semente": 42,
+    "tecnica": "fine-tuning completo"
+  },
+  "teste": {
+    "acuracia": 0.8,
+    "f1_macro": 0.802929292929293,
+    "relatorio": {
+      "entrega": {
+        "precision": 1.0,
+        "recall": 0.6,
+        "f1-score": 0.75,
+        "support": 5.0
+      },
+      "garantia_suporte": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "pagamento": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "produtos": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 5.0
+      },
+      "troca_devolucao": {
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "f1-score": 0.6666666666666666,
+        "support": 5.0
+      },
+      "accuracy": 0.8,
+      "macro avg": {
+        "precision": 0.840952380952381,
+        "recall": 0.8,
+        "f1-score": 0.802929292929293,
+        "support": 25.0
+      },
+      "weighted avg": {
+        "precision": 0.840952380952381,
+        "recall": 0.8,
+        "f1-score": 0.8029292929292928,
+        "support": 25.0
+      }
+    },
+    "matriz_confusao": [
+      [
+        3,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        4,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        4
+      ]
+    ]
+  },
+  "historico": [
+    {
+      "epoca": 1,
+      "loss_treino": 1.6039857956079335,
+      "acuracia_val": 0.48,
+      "f1_val": 0.36987522281639934
+    },
+    {
+      "epoca": 2,
+      "loss_treino": 1.456292253274184,
+      "acuracia_val": 0.64,
+      "f1_val": 0.5832167832167833
+    },
+    {
+      "epoca": 3,
+      "loss_treino": 1.304937903697674,
+      "acuracia_val": 0.76,
+      "f1_val": 0.6871794871794872
+    },
+    {
+      "epoca": 4,
+      "loss_treino": 1.1474388471016517,
+      "acuracia_val": 0.84,
+      "f1_val": 0.8023310023310023
+    },
+    {
+      "epoca": 5,
+      "loss_treino": 1.0736414377505963,
+      "acuracia_val": 0.84,
+      "f1_val": 0.8023310023310023
+    }
+  ],
+  "parametros": {
+    "total": 108926981,
+    "treinaveis": 108926981
+  },
+  "tempo_treino_s": 8.6,
+  "dispositivo": "cuda"
+}

@@ -1,0 +1,8 @@
+texto,real,previsto,confianca
+Qual a data estimada de chegada do meu pedido?,entrega,troca_devolucao,0.316
+Como restauro o fone para a configuração de fábrica?,garantia_suporte,produtos,0.285
+"Meu produto está fora da garantia, vocês consertam mesmo assim?",garantia_suporte,troca_devolucao,0.241
+Como sei se o pagamento do meu pedido foi aprovado?,pagamento,troca_devolucao,0.371
+Como faço para trocar um tamanho ou modelo?,troca_devolucao,pagamento,0.271
+Pedi ontem e quero receber ainda esta semana,entrega,troca_devolucao,0.343
+Quero mudar o endereço de entrega antes do envio,entrega,troca_devolucao,0.307

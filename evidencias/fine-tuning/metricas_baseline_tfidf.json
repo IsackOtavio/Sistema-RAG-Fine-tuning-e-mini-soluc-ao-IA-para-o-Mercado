@@ -1,0 +1,94 @@
+{
+  "modelo": "baseline_tfidf",
+  "hiperparametros": {
+    "vetorizador": "TF-IDF (1-2 gramas, sublinear)",
+    "classificador": "Regressao Logistica (C=10)"
+  },
+  "teste": {
+    "acuracia": 0.72,
+    "f1_macro": 0.7175757575757575,
+    "relatorio": {
+      "entrega": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1-score": 0.7272727272727273,
+        "support": 5.0
+      },
+      "garantia_suporte": {
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1-score": 0.6666666666666666,
+        "support": 5.0
+      },
+      "pagamento": {
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1-score": 0.6666666666666666,
+        "support": 5.0
+      },
+      "produtos": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 5.0
+      },
+      "troca_devolucao": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1-score": 0.7272727272727273,
+        "support": 5.0
+      },
+      "accuracy": 0.72,
+      "macro avg": {
+        "precision": 0.7266666666666667,
+        "recall": 0.72,
+        "f1-score": 0.7175757575757575,
+        "support": 25.0
+      },
+      "weighted avg": {
+        "precision": 0.7266666666666666,
+        "recall": 0.72,
+        "f1-score": 0.7175757575757575,
+        "support": 25.0
+      }
+    },
+    "matriz_confusao": [
+      [
+        4,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        4
+      ]
+    ]
+  },
+  "historico": null
+}
