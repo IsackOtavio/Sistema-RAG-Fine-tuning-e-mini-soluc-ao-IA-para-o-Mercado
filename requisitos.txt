@@ -1,0 +1,12 @@
+# Python 3.10 ou superior
+numpy
+pandas
+scikit-learn
+matplotlib
+faiss-cpu
+sentence-transformers
+torch
+transformers
+peft
+# opcional: geracao de respostas com LLM (--geracao llm)
+anthropic
