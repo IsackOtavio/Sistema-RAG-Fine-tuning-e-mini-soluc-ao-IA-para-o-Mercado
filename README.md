@@ -1,4 +1,4 @@
-# Recuperação de IA - Mini projeto (RAG, Fine-tuning e Solução de mercado)
+ - Mini projeto (RAG, Fine-tuning e Solução de mercado)
 
 Aluno: Isack Otavio Vasconcelos Souza - Faculdade Senac, turma 047, 4º semestre
 Professor: Heuryk Wylk - UC Inteligência Artificial
