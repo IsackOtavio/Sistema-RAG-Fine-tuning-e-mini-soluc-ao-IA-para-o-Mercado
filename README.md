@@ -1,0 +1,1 @@
+# Sistema-RAG-Fine-tuning-e-mini-soluc-ao-IA-para-o-Mercado
